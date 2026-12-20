@@ -1,0 +1,891 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RudawTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rudaw-tv.png" group-title="YouTube Live · Nachrichten Kurdisch",Rudaw TV (YouTube Live) [Backup]
+https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
+#EXTINF:-1 tvg-id="Kurdistan24.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdistan24.png" group-title="YouTube Live · Nachrichten Kurdisch",Kurdistan 24 (YouTube Live) [Backup]
+https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
+#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-kurdi-tr.png" group-title="YouTube Live · Vollprogramm Kurdisch",TRT Kurdî (YouTube Live) [Backup]
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="KurdsatNews.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-news.png" group-title="YouTube Live · Nachrichten Soranî",Kurdsat News (YouTube Live) [Backup]
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
+#EXTINF:-1 tvg-id="Kurdsat.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-tv.png" group-title="YouTube Live · Vollprogramm & Serien",Kurdsat (YouTube Live) [Backup]
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+#EXTINF:-1 tvg-id="NRT.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/nrt-tv.png" group-title="YouTube Live · Nachrichten Kurdisch",NRT HD (YouTube Live) [Backup]
+https://hlspackager.akamaized.net/live/DB/NRT_HD/HLS/NRT_HD.m3u8
+#EXTINF:-1 tvg-id="AVAMedia.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-media.png" group-title="YouTube Live · Unterhaltung & Serien Kurdisch",AVA Media (YouTube Live) [Backup]
+https://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV.m3u8
+#EXTINF:-1 tvg-id="WaarTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/waar-tv.png" group-title="YouTube Live · Kultur & Familie Badînî",Waar TV (YouTube Live) [Backup]
+https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
+#EXTINF:-1 tvg-id="ZarokTV.tr" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/zarok-tv-kurmanci.png" group-title="YouTube Live · Kinder & Filme Kurdisch",Zarok TV (YouTube Live) [Backup]
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-id="KurdmaxTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-family.png" group-title="YouTube Live · Filme & Serien Kurdisch",Kurdmax TV (YouTube Live · Filme & Serien) [Backup]
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MedyaHaber.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/sterk-tv.png" group-title="YouTube Live · Nachrichten Kurdisch",Medya Haber (YouTube Live) [Backup]
+https://hlspackager.akamaized.net/live/DB/MEDYA_HABER/HLS/MEDYA_HABER.m3u8
+#EXTINF:-1 tvg-id="RojhelatTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="YouTube Live · Nachrichten & Kultur",Rojhelat TV (YouTube Live) [Backup]
+https://hlspackager.akamaized.net/live/DB/ROJHELAT/HLS/ROJHELAT.m3u8
+#EXTINF:-1 tvg-id="GaliKurdistan.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/gali-kurdistan-tv.png" group-title="YouTube Live · Vollprogramm Kurdisch",Gelê Kurdistan TV (YouTube Live) [Backup]
+https://live.host247.net/gk/gksat/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-1-tr.png" group-title="YouTube Live · Ulusal & Dizi",TRT 1 (YouTube Live · Dizi & Live) [Backup]
+https://trt.daioncdn.net/trt-1/master.m3u8?app=web
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-haber-tr.png" group-title="YouTube Live · Nachrichten Türkisch",TRT Haber (YouTube Live) [Backup]
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-d-tr.png" group-title="YouTube Live · Serien & Dizi",Kanal D (YouTube Live · Dizi) [Backup]
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/show-tr.png" group-title="YouTube Live · Serien & Dizi",Show TV (YouTube Live · Dizi) [Backup]
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/showhd.m3u8
+#EXTINF:-1 tvg-id="ATV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/atv-tr.png" group-title="YouTube Live · Serien & Dizi",ATV (YouTube Live · Dizi) [Backup]
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/atvhd.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/star-tv-tr.png" group-title="YouTube Live · Serien & Dizi",Star TV (YouTube Live · Dizi) [Backup]
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:-1 tvg-id="NOW.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/now-tr.png" group-title="YouTube Live · Serien & Dizi",NOW Türkiye (YouTube Live · Dizi) [Backup]
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/nowhd.m3u8
+#EXTINF:-1 tvg-id="TV8.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tv8-tr.png" group-title="YouTube Live · Show & Unterhaltung",TV8 (YouTube Live · Show & Filme) [Backup]
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+#EXTINF:-1 tvg-id="NTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ntv-tr.png" group-title="YouTube Live · Nachrichten Türkisch",NTV (YouTube Live) [Backup]
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+#EXTINF:-1 tvg-id="HalkTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/halk-tv-tr.png" group-title="YouTube Live · Nachrichten Türkisch",Halk TV (YouTube Live) [Backup]
+https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+#EXTINF:-1 tvg-id="Haberturk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haberturk-tr.png" group-title="YouTube Live · Nachrichten Türkisch",Habertürk TV (YouTube Live) [Backup]
+https://tv.ensonhaber.com/haberturk/haberturk.m3u8
+#EXTINF:-1 tvg-id="CNNTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/cnn-turk-tr.png" group-title="YouTube Live · Nachrichten Türkisch",CNN Türk (YouTube Live) [Backup]
+http://85.117.61.84/cnnturk/index.m3u8
+#EXTINF:-1 tvg-id="Kanal7.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-7-tr.png" group-title="YouTube Live · Filme & Dizi",Kanal 7 (YouTube Live · Filme & Dizi) [Backup]
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+#EXTINF:-1 tvg-id="AHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-haber-tr.png" group-title="YouTube Live · Nachrichten Türkisch",A Haber (YouTube Live) [Backup]
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+#EXTINF:-1 tvg-id="BloombergHT.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bloomberg-ht-tr.png" group-title="YouTube Live · Wirtschaft Türkisch",Bloomberg HT (YouTube Live) [Backup]
+https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
+#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-spor-tr.png" group-title="YouTube Live · Sport Türkisch",TRT Spor (YouTube Live) [Backup]
+https://trt.daioncdn.net/trtspor/master.m3u8?app=web
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-spor-tr.png" group-title="YouTube Live · Sport Türkisch",TRT Spor Yıldız (YouTube Live) [Backup]
+https://trt.daioncdn.net/trtsporyildiz/master.m3u8?app=web
+#EXTINF:-1 tvg-id="ASpor.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png" group-title="YouTube Live · Sport Türkisch",A Spor (YouTube Live) [Backup]
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="YouTube Live · Nachrichten Türkisch",Haber Global (YouTube Live) [Backup]
+https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tagesschau24-de.png" group-title="YouTube Live · Nachrichten Deutsch",tagesschau24 (YouTube Live) [Backup]
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 tvg-id="DeutscheWelleDE.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dw-de.png" group-title="YouTube Live · Nachrichten Deutsch",DW Deutsch (YouTube Live) [Backup]
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-id="NuceTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ronahi-tv.png" group-title="Nachrichten · Kurmancî",Nûçe TV HD (Nuce TV)
+https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
+#EXTINF:-1 tvg-id="SterkTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/sterk-tv.png" group-title="Vollprogramm · Kurmancî",Stêrk TV HD
+https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
+#EXTINF:-1 tvg-id="SterkTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/sterk-tv.png" group-title="Vollprogramm · Kurmancî",Stêrk TV HD (Alt Mirror)
+https://zindi.sterk.tv/live/sterk.m3u8
+#EXTINF:-1 tvg-id="SterkTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/sterk-tv.png" group-title="Vollprogramm · Kurmancî",Stêrk TV HD (Backup IP)
+http://54.36.110.140/live1/live1.m3u8
+#EXTINF:-1 tvg-id="RonahiTV.sy" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ronahi-tv.png" group-title="Nachrichten · Rojava",Ronahî TV HD
+https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
+#EXTINF:-1 tvg-id="JinTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/jin-tv.png" group-title="Kultur & Familie · Kurdisch",Jin TV HD
+https://hlspackager.akamaized.net/live/DB/JIN_TV/HLS/JIN_TV.m3u8
+#EXTINF:-1 tvg-id="JinTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/jin-tv.png" group-title="Kultur & Familie · Kurdisch",Jin TV HD (Alt Mirror)
+https://live.jintv.org/medialive/jintv.m3u8
+#EXTINF:-1 tvg-id="RojavaTV.sy" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojava-tv.png" group-title="Vollprogramm · Rojava",Rojava TV HD
+https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
+#EXTINF:-1 tvg-id="CiraTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/cira-tv.png" group-title="Kultur & Musik · Kurdisch",Çira TV HD
+https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
+#EXTINF:-1 tvg-id="MedMuzik.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/med-muzik.png" group-title="Musik · Kurdisch",Med Muzîk HD
+https://hlspackager.akamaized.net/live/DB/MED_MUSIC/HLS/MED_MUSIC.m3u8
+#EXTINF:-1 tvg-id="MedMuzik.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/med-muzik.png" group-title="Musik · Kurdisch",Med Muzîk HD (Backup IP)
+http://54.36.110.140/live3/live3.m3u8
+#EXTINF:-1 tvg-id="RudawTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rudaw-tv.png" group-title="Nachrichten · Kurdistan",Rudaw TV HD (Offiziell Mirror)
+https://live.rudaw.net/hls/rudaw-tv/master.m3u8
+#EXTINF:-1 tvg-id="WaarTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/waar-tv.png" group-title="Kultur & Familie · Badînî",Waar TV HD (Backup Mirror)
+https://live.kwikmotion.com/waarmedialive/waarmedia.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="WaarTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/waar-tv.png" group-title="Kultur & Familie · Badînî",Waar TV HD (Kwikmotion CDN)
+https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
+#EXTINF:-1 tvg-id="ZagrosTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/zagros-tv.png" group-title="Vollprogramm · Kurdistan",Zagros TV HD
+https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
+#EXTINF:-1 tvg-id="PayamTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/payam-tv.png" group-title="Nachrichten & Kultur · Kurdisch",Payam TV HD
+https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
+#EXTINF:-1 tvg-id="PayamTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/payam-tv.png" group-title="Nachrichten & Kultur · Kurdisch",Payam TV HD (Backup Mirror)
+https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8
+#EXTINF:-1 tvg-id="ZarokTVSorani.tr" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/zarok-tv-sorani.png" group-title="Kinder & Familie · Soranî",Zarok TV (Soranî)
+https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-kurdi-tr.png" group-title="Vollprogramm · Kurdisch",TRT Kurdî HD (1440p Direkt)
+https://tv-trtkurdi.medya.trt.com.tr/master_1440.m3u8
+#EXTINF:-1 tvg-id="Channel8.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/channel-8.png" group-title="Nachrichten & Vollprogramm · Kurdistan",Channel 8 Kurdish HD
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="Channel8.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/channel-8.png" group-title="Nachrichten & Vollprogramm · Kurdistan",Channel 8 Kurdish HD (Backup)
+https://live.channel8.com/Channel8-Kurdish/index.m3u8
+#EXTINF:-1 tvg-id="AVAMedia.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-media.png" group-title="Unterhaltung · Kurdistan",AVA Media HD (1080p Direkt)
+https://ava002.xyz/upload/images/1080.m3u8
+#EXTINF:-1 tvg-id="AVASeries.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-series.png" group-title="Serien · Kurdistan",AVA Series HD
+https://avaserieshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ShamsTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/shams-tv.png" group-title="Nachrichten & Kultur · Kurdistan",Shams TV Kurdistan HD
+https://stream.shams.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="GaliKurdistanPlus.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/gali-kurdistan-plus.png" group-title="Vollprogramm · Slemanî",Gali Kurdistan Plus HD
+https://live.host247.net/gk/gkplus/playlist.m3u8
+#EXTINF:-1 tvg-id="KirkukTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kirkuk-tv.png" group-title="Regional · Kerkûk",Kirkuk TV HD
+https://live.kirkuklive.live/hls/stream/index.m3u8
+#EXTINF:-1 tvg-id="AlIraqiaKurdish.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/al-iraqia-kurdish.png" group-title="Vollprogramm · Kurdisch",Al Iraqia Kurdish HD
+https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
+#EXTINF:-1 tvg-id="KurdChannel.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Vollprogramm · Kurdisch",Kurd Channel HD
+https://kurdchhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="WelatTV.sy" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/welat-tv.png" group-title="Kultur & Regional · Kurdisch",Welat TV HD
+https://stream.badinan.xyz/welat/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WelatTV.sy" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/welat-tv.png" group-title="Kultur & Regional · Kurdisch",Welat TV HD (Backup)
+http://stream.welattv.net:1935/welat/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="4Kurd.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/4-kurd.png" group-title="Musik & Unterhaltung · Kurdisch",4 Kurd HD
+https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="KomalaTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/komala-tv.png" group-title="Nachrichten · Rojhelat",Komala TV HD
+https://komhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AmozhgaryTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/amozhgary-tv.png" group-title="Kultur & Bildung · Kurdistan",Amozhgary TV HD
+https://app-live.org/live/3268334b/index.m3u8
+#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/afarin-tv.png" group-title="Kinder & Familie · Kurdisch",Afarin TV HD
+https://65f16f0fdfc51.streamlock.net:443/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="AfarinBaxcha.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/afarin-tv.png" group-title="Kinder & Familie · Kurdisch",Afarin Baxcha HD (Kids)
+https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="FarmodaTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/amozhgary-tv.png" group-title="Kultur & Bildung · Kurdistan",FarmodaTV HD (1080p)
+https://avr.host247.net/live/FarmodaTV/playlist.m3u8
+#EXTINF:-1 tvg-id="AvarTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-media.png" group-title="Unterhaltung · Kurdistan",Avar TV HD (1080p)
+https://avr.host247.net/live/AvarTv/playlist.m3u8
+#EXTINF:-1 tvg-id="Hormzyar.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Vollprogramm · Kurdistan",Hormzyar HD
+http://avrstream.com:1935/live/HormzyarHD/playlist.m3u8
+#EXTINF:-1 tvg-id="KhakTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/khak-tv.png" group-title="Kultur · Slemanî",Khak TV HD
+http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8
+#EXTINF:-1 tvg-id="AlaTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ala-tv.png" group-title="Regional · Kurdistan",Ala TV HD
+http://avrstream.com:1935/live/ala-hd/playlist.m3u8
+#EXTINF:-1 tvg-id="IMKTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/imk-tv.png" group-title="Musik & Kultur · Kurdistan",IMK TV HD
+http://imkhd.ddns.net:1935/live/imkhd/playlist.m3u8
+#EXTINF:-1 tvg-id="BarinTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/barin-tv.png" group-title="Familie & Filme · Kurdistan",Barin TV HD
+http://baskhd.ddns.net:40/live/BarinfamilyHD/playlist.m3u8
+#EXTINF:-1 tvg-id="BaskTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/bask-tv.png" group-title="Regional · Kurdistan",Bask TV HD
+http://baskhd.ddns.net:40/live/baskhd/playlist.m3u8
+#EXTINF:-1 tvg-id="BaskTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/bask-tv.png" group-title="Regional · Kurdistan",Bask TV HD (Backup)
+http://baskhd2.ddns.net:1935/live/basktv/playlist.m3u8
+#EXTINF:-1 tvg-id="DerinTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/derin-tv.png" group-title="Familie · Kurdistan",Derin TV HD
+http://baskhd.ddns.net:40/live/Derin/playlist.m3u8
+#EXTINF:-1 tvg-id="QellatTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/qellat-tv.png" group-title="Regional · Hewlêr",Qellat TV HD
+http://213.32.255.86:1935/live/Qellat_tv/hawezhd.m3u8
+#EXTINF:-1 tvg-id="SadaTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/sada-tv.png" group-title="Unterhaltung · Kurdistan",Sada TV HD
+http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
+#EXTINF:-1 tvg-id="SadaTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/sada-tv.png" group-title="Unterhaltung · Kurdistan",Sada TV HD (Backup)
+http://sada-hd.ddns.net:40/live/sadatv/index.m3u8
+#EXTINF:-1 tvg-id="ShnaTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/shna-tv.png" group-title="Regional · Kurdistan",Shna TV HD
+http://shnatv.ddns.net:1935/live/shnatv/playlist.m3u8
+#EXTINF:-1 tvg-id="MihrabTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/mihrab-tv.png" group-title="Kultur · Kurdistan",Mihrab TV HD
+http://baskhd.ddns.net:40/live/MihrabTV/playlist.m3u8
+#EXTINF:-1 tvg-id="Mixkurdy.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/mixkurdy.png" group-title="Musik & Unterhaltung · Kurdistan",Mixkurdy HD
+https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
+#EXTINF:-1 tvg-id="RanyaCityTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ranya-city.png" group-title="Regional · Ranya",Ranya City TV
+https://avr.host247.net/Ranya/RanyaCity/playlist.m3u8
+#EXTINF:-1 tvg-id="EuroKurdTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/euro-kurd.png" group-title="Diaspora · Kurdisch",Euro Kurd TV HD
+http://baskhd.ddns.net:40/live/Eurokurd/index.m3u8
+#EXTINF:-1 tvg-id="EuroKurdTV.kur" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/euro-kurd.png" group-title="Diaspora · Kurdisch",Euro Kurd TV HD (Backup)
+http://eurokurd.mymediapc.net:40/live/Eurokurd/playlist.m3u8
+#EXTINF:-1 tvg-id="SercemTV.tr" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/sercem.png" group-title="Kultur & Regional · Kurdisch",Sercem TV HD
+https://canli.sercemtv.com.tr/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="IlkeTV.tr" tvg-logo="https://stream.ilketv.com.tr/assets/img/logo.png" group-title="Nachrichten & Kultur · Kurdisch",Ilke TV
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+#EXTINF:-1 tvg-id="KordestanTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kordestan-tv.png" group-title="Regional · Sine (Rojhelat)",Kordestan TV HD (Rojhelat)
+https://ncdn.telewebion.ir/kordestan/live/576p/index.m3u8
+#EXTINF:-1 tvg-id="MahabadTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/mahabad-tv.png" group-title="Regional · Mehabad (Rojhelat)",Mahabad TV HD (Rojhelat)
+https://ncdn.telewebion.ir/mahabad/live/576p/index.m3u8
+#EXTINF:-1 tvg-id="IlamTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ilam-tv.png" group-title="Regional · Îlam (Rojhelat)",Ilam TV HD (Rojhelat)
+https://ncdn.telewebion.ir/ilam/live/576p/index.m3u8
+#EXTINF:-1 tvg-id="ZagrosKermanshah.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/zagros-tv.png" group-title="Regional · Kirmaşan (Rojhelat)",Zagros Kermanshah HD (Rojhelat)
+https://ncdn.telewebion.ir/zagros/live/576p/index.m3u8
+#EXTINF:-1 tvg-id="WestAzerbaijanTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="Regional · Urmiye (Rojhelat)",West Azerbaijan TV (Urmia)
+https://ncdn.telewebion.ir/azarbayjangharbi/live/576p/index.m3u8
+#EXTINF:-1 tvg-id="AtrakTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="Regional · Xorasan",Atrak TV (Khorasan Kurds)
+https://ncdn.telewebion.ir/atrak/live/576p/index.m3u8
+#EXTINF:-1 tvg-id="NRTSport.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/nrt-tv.png" group-title="Sport Live · Kurdistan",NRT Sport HD
+https://andam.uk/ytlive/nrtsport/index.m3u8
+#EXTINF:-1 tvg-id="ParwardaHawler.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdistan24.png" group-title="Bildung & Regional · Hewlêr",Parwardayi Hawler TV
+https://parwarda.unitedmixmedia.tv/Parwardayi_Hawler/index.m3u8
+#EXTINF:-1 tvg-id="ParwardaSlemani.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-tv.png" group-title="Bildung & Regional · Slemanî",Parwarda TV Slemani
+https://parwarda.unitedmixmedia.tv/Parwarda/index.m3u8
+#EXTINF:-1 tvg-id="ParwardaDuhok.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/waar-tv.png" group-title="Bildung & Regional · Dihok",Parwardayi Duhok TV
+https://parwarda.unitedmixmedia.tv/Parwardayi_Duhok/index.m3u8
+#EXTINF:-1 tvg-id="HalabjaTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-media.png" group-title="Lokal & Kultur · Halabja Kurdisch",Halabja TV HD
+http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
+#EXTINF:-1 tvg-id="AvarTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-media.png" group-title="Unterhaltung · Kurdistan",Avar TV HD (Alt Mirror)
+http://avrstream.com:1935/live/AvarTv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/afarin-tv.png" group-title="Kinder & Familie · Kurdisch",Afarin TV HD (Flashmediacast)
+http://afarinTV.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="AfarinBaxcha.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/afarin-tv.png" group-title="Kinder & Zeichentrick · Kurdisch",Afarin Baxcha HD
+https://5dcabf026b188.streamlock.net/afarinTV/livestream/chunklist_w286602395.m3u8
+#EXTINF:-1 tvg-id="AlSharqiya.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-news.png" group-title="Nachrichten & Kultur · Irak / Kurdistan",Al Sharqiya HD
+https://5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSharqiyaNews.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-news.png" group-title="Nachrichten · Irak / Kurdistan",Al Sharqiya News HD
+https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/playlist.m3u8
+#EXTINF:-1 tvg-id="WestAzerbaijanTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="Regional & Kultur · Urmia",West Azerbaijan TV (Urmia HD)
+https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
+#EXTINF:-1 tvg-id="AtrakTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="Regional & Kurmancî · Khorasan",Atrak TV (Khorasan Kurds)
+https://ncdn.telewebion.ir/atrak/live/playlist.m3u8
+#EXTINF:-1 tvg-id="KidcoTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/afarin-tv.png" group-title="Kinder & Bildung · Kurdisch",Kidco TV HD Kurdisch
+http://avrstream.com:1935/live/kidcohd/playlist.m3u8
+#EXTINF:-1 tvg-id="AshtiQuran.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/amozhgary-tv.png" group-title="Religion & Koran · Kurdisch",Ashti Quran TV HD
+http://avrstream.com:1935/live/AshtiTV/playlist.m3u8
+#EXTINF:-1 tvg-id="IraqiaNews.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/al-iraqia-kurdish.png" group-title="Nachrichten & Politik · Bagdad / Erbil",Al Iraqia News HD
+https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+#EXTINF:-1 tvg-id="AVAMedia.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-media.png" group-title="Unterhaltung & Serien · Kurdistan",AVA Media HD (Akamai CDN)
+http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV.m3u8
+#EXTINF:-1 tvg-id="EmanTv.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/amozhgary-tv.png" group-title="Kultur & Wissen · Kurdistan",EmanTV HD
+https://avr.host247.net/live/emantv/playlist.m3u8
+#EXTINF:-1 tvg-id="ZoomNews.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-news.png" group-title="Nachrichten · Kurdistan",Zoom News HD
+https://live.zoomnews.info/live/Zoom_playlist.m3u8
+#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdistan24.png" group-title="Vollprogramm · Kurdistan",Kurdistan TV HD (Direkt)
+https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AryenTV.se" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/aryen-tv.png" group-title="Nachrichten & Kultur · Kurdisch",Aryen TV HD (Direkt)
+https://aryen.tv/live/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BefrinTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-tv.png" group-title="Kultur & Unterhaltung · Kurdistan",Befrin TV HD
+https://cdn.karwan.tv/befrin-tv/index.m3u8
+#EXTINF:-1 tvg-id="GEMKids.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/zarok-tv-sorani.png" group-title="Kinder & Animation · Kurdisch",GEM Kids Kurdisch HD
+https://cdn.karwan.tv/gewher-kids/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Kurd7.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Unterhaltung & Kultur · Kurdistan",Kurd 7 HD
+http://avrstream.com:1935/live/Kurd7HD/playlist.m3u8
+#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/afarin-tv.png" group-title="Kinder & Familie · Kurdisch",Afarin TV HD (Kids Kurdisch Alt)
+https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdistan24.png" group-title="Vollprogramm · Kurdistan",Kurdistan TV HD (Hawez 1080p)
+https://5a3ed7a72ed4b.streamlock.net:443/live/SMIL:myStream.smil/HawezHD.m3u8
+#EXTINF:-1 tvg-id="ZagrosTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/zagros-tv.png" group-title="Vollprogramm · Kurdistan",Zagros TV HD (Streamlock Mirror)
+https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AVAMedia.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-media.png" group-title="Unterhaltung & Familie · Kurdistan",AVA Media HD (Akamai High)
+http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
+#EXTINF:-1 tvg-id="ZarokTVSorani.tr" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/zarok-tv-sorani.png" group-title="Kinder & Familie · Soranî",Zarok TV (Soranî Alt Mirror)
+https://zindisorani.zaroktv.com.tr/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="ShamsTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/shams-tv.png" group-title="Nachrichten & Kultur · Kurdistan",Shams TV Kurdistan HD (Alt Mirror)
+https://stream.shams.tv/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="BefrinTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-tv.png" group-title="Kultur & Unterhaltung · Kurdistan",Befrin TV HD (Stream Track)
+https://cdn.karwan.tv/befrin-tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Kurdsat.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-tv.png" group-title="Vollprogramm · Soranî",Kurdsat HD (Alt Audio Track)
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD-mp4a_128000_eng=20000.m3u8
+#EXTINF:-1 tvg-id="GaliKurdistan.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/gali-kurdistan-tv.png" group-title="Nachrichten & Regional · Slemanî",Gali Kurdistan FHD (Port 443)
+https://live.host247.net:443/gk/gksat/chunklist.m3u8
+#EXTINF:-1 tvg-id="InfinityTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Unterhaltung · Kurdistan",Infinity TV HD (Kurdistan)
+https://cdn.karwan.tv/infinity-tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="DijlahTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-news.png" group-title="Nachrichten & Kultur · Irak / Kurdistan",Dijlah TV HD (Irak / Kurdistan)
+https://ghaasiflu.online/Dijlah/index.m3u8
+#EXTINF:-1 tvg-id="SamarraTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Regional & Kultur · Irak / Kurdistan",Samarra TV HD (Irak / Kurdistan)
+https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="UTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-media.png" group-title="Unterhaltung · Irak / Kurdistan",UTV Iraq HD (Irak / Kurdistan)
+https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
+#EXTINF:-1 tvg-id="MBCIraq.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-family.png" group-title="Vollprogramm · Irak / Kurdistan",MBC Iraq HD (Irak / Kurdistan)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+#EXTINF:-1 tvg-id="IshtarTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/cira-tv.png" group-title="Kultur & Regional · Ninive / Kurdistan",Ishtar TV HD (Kurdistan / Ninive)
+https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
+#EXTINF:-1 tvg-id="AlIraqia.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/al-iraqia-kurdish.png" group-title="Vollprogramm · Irak / Kurdistan",Al Iraqia HD (Irak / Kurdistan)
+https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
+#EXTINF:-1 tvg-id="AlRasheedTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-news.png" group-title="Nachrichten & Kultur · Irak / Kurdistan",Al Rasheed TV HD (Irak / Kurdistan)
+https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
+#EXTINF:-1 tvg-id="AlhurraTVIraq.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-news.png" group-title="Nachrichten · Irak / Kurdistan",Alhurra Iraq HD
+https://mbnvvideoingest-i.akamaihd.net/hls/live/1004674/MBNV_ALHURRA_IRAQ/playlist.m3u8
+#EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Regional & Kultur · Irak",Alawla TV HD (Irak)
+https://live.alawla.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AlghadeerTV.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-news.png" group-title="Nachrichten · Irak",Alghadeer TV HD (Irak)
+https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
+#EXTINF:-1 tvg-id="HalabTodayTV.sy" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ronahi-tv.png" group-title="Nachrichten & Regional · Syrien / Rojava",Halab Today TV HD (Nordsyrien / Rojava)
+https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="SyriaTV.sy" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ronahi-tv.png" group-title="Nachrichten & Kultur · Syrien",Syria TV HD (Syrien / Rojava)
+https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AlSouriyaTV.sy" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Vollprogramm · Syrien",Al-Souriya TV HD
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
+#EXTINF:-1 tvg-id="Althania.sy" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Kultur & Doku · Syrien",Althania TV HD
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MihanTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="Nachrichten & Kultur · Iran / Rojhelat",Mihan TV HD (Iran / Rojhelat)
+https://iptv.mihantv.com/mihantv/playlist.m3u8
+#EXTINF:-1 tvg-id="AsilTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="Kultur & Unterhaltung · Regional",Asil TV HD
+https://live.asil.tv/asiltv/index.m3u8
+#EXTINF:-1 tvg-id="iFilm2.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-family.png" group-title="Filme & Serien · Regional",iFilm 2 HD (Filme & Serien)
+https://live.presstv.co.uk/hls/ifilm2.m3u8
+#EXTINF:-1 tvg-id="iFilmPersian.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-family.png" group-title="Filme & Serien · Regional",iFilm Persian HD (Filme & Serien)
+https://live.presstv.co.uk/hls/ifilmfa.m3u8
+#EXTINF:-1 tvg-id="OXIRTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="Kultur & Unterhaltung · Regional",OXIR TV HD
+https://hls.oxir.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="BarinMovies.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Filme & Kino · Kurdistan",Barin Movies TV HD (Kurdisch)
+https://cdn.karwan.tv/barin-movies/index.m3u8
+#EXTINF:-1 tvg-id="BarinFamily.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-family.png" group-title="Familie & Kultur · Kurdistan",Barin Family TV HD (Kurdisch)
+http://baskhd.ddns.net:40/live/BarinfamilyHD/mono.m3u8
+#EXTINF:-1 tvg-id="NewFamily.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-family.png" group-title="Familie & Unterhaltung · Kurdistan",New Family TV HD (Kurdisch)
+https://cdn.karwan.tv/bnar-family/index.m3u8
+#EXTINF:-1 tvg-id="NewMovies.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/ava-family.png" group-title="Filme & Kino · Kurdistan",New Movies TV HD (Kurdisch)
+https://cdn.karwan.tv/bnar-movies/index.m3u8
+#EXTINF:-1 tvg-id="NewAction.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Action & Filme · Kurdistan",New Action TV HD (Kurdisch)
+https://cdn.karwan.tv/bnar-action/index.m3u8
+#EXTINF:-1 tvg-id="ZaytounSport.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Sport · Kurdistan",Zaytoun Sport TV HD (Kurdisch)
+https://barham.short.gy/zvgsport.m3u8
+#EXTINF:-1 tvg-id="MixKurdy.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/vin-tv.png" group-title="Musik & Unterhaltung · Kurdisch",Mix Kurdy TV HD
+http://avrstream.com:1935/live/Mix-kurdy/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="GaliKurdistan.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/gali-kurdistan-tv.png" group-title="Vollprogramm · Slemanî",Gelê Kurdistan TV HD (Host247)
+https://live.host247.net/gk/gksat/chunklist_w1377661411.m3u8
+#EXTINF:-1 tvg-id="KordestanTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="Regional & Kultur · Rojhelat",Kordestan TV HD (Sanandaj · Rojhelat)
+https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8
+#EXTINF:-1 tvg-id="MahabadTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="Regional & Kultur · Rojhelat",Mahabad TV HD (Rojhelat)
+https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8
+#EXTINF:-1 tvg-id="IlamTV.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/rojhelat-tv.png" group-title="Regional & Kultur · Rojhelat",Ilam TV HD (Rojhelat)
+https://ncdn.telewebion.ir/ilam/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ZagrosIR.ir" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/zagros-tv.png" group-title="Regional & Kultur · Rojhelat",Zagros TV (Kermanshah · Rojhelat)
+https://ncdn.telewebion.ir/zagros/live/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSharqiya.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurdsat-news.png" group-title="Vollprogramm · Irak / Kurdistan",Al Sharqiya HD (1080p Irak)
+https://indexforce.com/tvhighres/mystream/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSharqiyaKabla.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/kurd-channel.png" group-title="Kultur · Irak / Kurdistan",Al Sharqiya Min Kabla HD
+https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AnadoluNetTV.tr" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" group-title="Ulusal & Regional · Türkei",Anadolu Net TV (1080p)
+https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-1-tr.png" group-title="Ulusal & Dizi · Türkei",TRT 1 HD (Medya TRT)
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/show-tr.png" group-title="Serien & Dizi · Türkei",Show TV HD (1080p Ciner)
+https://ciner.daioncdn.net/show-tv/show-tv.m3u8?app=showtv_web&ce=3
+#EXTINF:-1 tvg-id="TV4.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · Türkei",TV4 HD
+https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+#EXTINF:-1 tvg-id="MeltemTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Ulusal · Türkei",Meltem TV HD
+https://edge1.socialsmart.tv/meltemtv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="DSmartHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · Türkei",D-Smart Haber Çoklu Ekran HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/dsmart/cokluekran/haber.m3u8
+#EXTINF:-1 tvg-id="TurkHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · Türkei",THTürk Haber TV HD
+https://edge1.socialsmart.tv/thturkhaber/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/show-tr.png" group-title="Serien & Dizi · Türkei",Show TV HD (1080p Ercdn)
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+#EXTINF:-1 tvg-id="ShowTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/show-turk-tr.png" group-title="Diaspora & Dizi · Europa/TR",Show Türk HD
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
+#EXTINF:-1 tvg-id="EuroD.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/euro-d-tr.png" group-title="Diaspora & Dizi · Europa/TR",Euro D HD
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 tvg-id="A2TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a2-tr.png" group-title="Serien & Klassiker · Türkei",A2 TV HD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 tvg-id="teve2.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/teve2-tr.png" group-title="Serien & Filme · Türkei",Teve2 HD
+https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
+#EXTINF:-1 tvg-id="teve2.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/teve2-tr.png" group-title="Serien & Filme · Türkei",Teve2 HD (Backup)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tv2hd.m3u8
+#EXTINF:-1 tvg-id="TLC.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tlc-tr.png" group-title="Unterhaltung & Doku · Türkei",TLC Türkiye HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tlchd.m3u8
+#EXTINF:-1 tvg-id="DMAX.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/dmax-tr.png" group-title="Dokumentation & Lifestyle · Türkei",DMAX Türkiye HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/dmaxhd.m3u8
+#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/beyaz-tv-tr.png" group-title="Ulusal & Talk · Türkei",Beyaz TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/beyazhd.m3u8
+#EXTINF:-1 tvg-id="TRTTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-turk-tr.png" group-title="Diaspora & Vollprogramm · Türkei",TRT Türk HD
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-avaz-tr.png" group-title="Kultur · Türkei",TRT Avaz HD
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-cocuk-tr.png" group-title="Kinder · Türkei",TRT Çocuk HD
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-cocuk-tr.png" group-title="Kinder · Türkei",TRT Diyanet Çocuk HD
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-muzik-tr.png" group-title="Musik · Türkei",TRT Müzik HD
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-world-tr.png" group-title="Nachrichten · Türkei",TRT World HD
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="SozcuTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/halk-tv-tr.png" group-title="Nachrichten · Türkei",Sözcü TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
+#EXTINF:-1 tvg-id="KRTTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/krt-tr.png" group-title="Nachrichten · Türkei",KRT TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
+#EXTINF:-1 tvg-id="TV100.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tv100-tr.png" group-title="Nachrichten & Talk · Türkei",TV100 HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tv100hd.m3u8
+#EXTINF:-1 tvg-id="EkolTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten & Talk · Türkei",Ekol TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/ekoltvhd.m3u8
+#EXTINF:-1 tvg-id="TVNET.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tvnet-tr.png" group-title="Nachrichten · Türkei",TVNET HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tvnethd.m3u8
+#EXTINF:-1 tvg-id="UlkeTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ulke-tv-tr.png" group-title="Nachrichten · Türkei",Ülke TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/ulketvhd.m3u8
+#EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/benguturk-tv-tr.png" group-title="Nachrichten · Türkei",Bengütürk TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/benguturkhd.m3u8
+#EXTINF:-1 tvg-id="LiderHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · Türkei",Lider Haber TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/liderhaberhd.m3u8
+#EXTINF:-1 tvg-id="GZT.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tvnet-tr.png" group-title="Dokumentation & Kultur · Türkei",GZT TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/gzthd.m3u8
+#EXTINF:-1 tvg-id="ANews.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-news-tr.png" group-title="Nachrichten · Türkei",A News HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/anewshd.m3u8
+#EXTINF:-1 tvg-id="APara.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-para-tr.png" group-title="Wirtschaft · Türkei",A Para HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/aparahd.m3u8
+#EXTINF:-1 tvg-id="24TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/24-tr.png" group-title="Nachrichten · Türkei",24 TV HD
+https://tv.ensonhaber.com/tv24/tv24.m3u8
+#EXTINF:-1 tvg-id="24TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/24-tr.png" group-title="Nachrichten · Türkei",24 TV HD (Backup)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/24tvhd.m3u8
+#EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-7-avrupa-tr.png" group-title="Diaspora · Europa/TR",Kanal 7 Avrupa HD
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
+#EXTINF:-1 tvg-id="CNBCe.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/cnbc-e-tr.png" group-title="Serien & Kultur · Türkei",CNBC-e HD
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 tvg-id="Ekoturk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ekoturk-tr.png" group-title="Wirtschaft · Türkei",Ekotürk HD
+https://cdn.ekoturk.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tgrt-haber-tr.png" group-title="Nachrichten · Türkei",TGRT Haber HD
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-id="TGRTBelgesel.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tgrt-belgesel-tr.png" group-title="Dokumentation · Türkei",TGRT Belgesel HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tgrtbelgeselhd.m3u8
+#EXTINF:-1 tvg-id="FlashHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/flash-tv-tr.png" group-title="Nachrichten · Türkei",Flash Haber TV HD
+https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="360TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Ulusal & Filme · Türkei",360 TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/360hd.m3u8
+#EXTINF:-1 tvg-id="360TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Ulusal & Filme · Türkei",360 TV HD (Backup)
+https://tv.ensonhaber.com/tv360/tv360.m3u8
+#EXTINF:-1 tvg-id="TYTTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · Türkei",TYT Türk HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tytturkhd.m3u8
+#EXTINF:-1 tvg-id="TV5.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tv5-tr.png" group-title="Nachrichten & Kultur · Türkei",TV5 HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tv5hd.m3u8
+#EXTINF:-1 tvg-id="VavTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/vav-tv-tr.png" group-title="Kultur & Geschichte · Türkei",Vav TV HD
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DostTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyanet-tv-tr.png" group-title="Kultur · Türkei",Dost TV HD
+https://dost.stream.emsal.im/tv/live.m3u8
+#EXTINF:-1 tvg-id="DreamTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/dream-turk-tr.png" group-title="Musik · Türkei",Dream Türk HD
+https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Musik · Türkei",PowerTürk TV HD
+https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkSlow.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Musik · Türkei",PowerTürk Slow HD
+https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkAkustik.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Musik · Türkei",PowerTürk Akustik HD
+https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/power-tv-tr.png" group-title="Musik · Türkei",Power TV HD
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Number1Dance.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/number1-tv-tr.png" group-title="Musik · Türkei",Number 1 Dance HD
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
+#EXTINF:-1 tvg-id="MinikaCocuk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/minika-cocuk-tr.png" group-title="Kinder · Türkei",Minika Çocuk HD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
+#EXTINF:-1 tvg-id="MinikaGo.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/minika-go-tr.png" group-title="Kinder · Türkei",Minika GO HD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/cartoon-network-tr.png" group-title="Kinder & Animation · Türkei",Cartoon Network Türkiye HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/cartoonnetworktr.m3u8
+#EXTINF:-1 tvg-id="Spacetoon.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/cartoon-network-tr.png" group-title="Kinder & Anime · Türkei",Spacetoon Türkiye HD
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+#EXTINF:-1 tvg-id="BRT1.cy" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/cyprus/brt-1-cy.png" group-title="Vollprogramm · KKTC/Türkei",BRT 1 HD (Nordzypern)
+https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
+#EXTINF:-1 tvg-id="BRT3.cy" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/cyprus/brt-1-cy.png" group-title="Regional · KKTC/Türkei",BRT 3 HD (Nordzypern)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/brt3.m3u8
+#EXTINF:-1 tvg-id="EdessaTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyar-tv-tr.png" group-title="Regional · Şanlıurfa",Edessa TV HD (Şanlıurfa)
+https://canli.edessatv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Haber61TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Regional · Trabzon",Haber61 TV HD (Trabzon)
+https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
+#EXTINF:-1 tvg-id="Kanal23.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyar-tv-tr.png" group-title="Regional · Elazığ",Kanal 23 HD (Elazığ)
+https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
+#EXTINF:-1 tvg-id="KocaeliTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Kocaeli",Kocaeli TV HD
+https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="GuneydoguTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyar-tv-tr.png" group-title="Regional · Güneydoğu",Güneydoğu TV HD
+https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="YOLTV.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/yol-tv-tr.png" group-title="Kultur & Europa · Türkei",YOL TV HD
+https://live.yoltv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="DiyarTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyar-tv-tr.png" group-title="Regional · Diyarbakır",Diyar TV HD
+https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
+#EXTINF:-1 tvg-id="DiyanetTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyanet-tv-tr.png" group-title="Kultur · Türkei",Diyanet TV HD
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Cine1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Filme & Serien · Türkei",Cine 1 HD
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="ASpor.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png" group-title="Sport Live · Türkei",A Spor HD
+https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
+#EXTINF:-1 tvg-id="beINSportsHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-haber-tr.png" group-title="Sport Live · Türkei",beIN Sports Haber HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/beinsportshaber.m3u8
+#EXTINF:-1 tvg-id="TivibuSpor.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tivibu-spor-tr.png" group-title="Sport Live · Türkei",Tivibu Spor HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tivibusporhd.m3u8
+#EXTINF:-1 tvg-id="CNNTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/cnn-turk-tr.png" group-title="Nachrichten · Türkei",CNN Türk HD (Filbox Backup)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/cnnturkhd.m3u8
+#EXTINF:-1 tvg-id="KralPopTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kral-pop-tr.png" group-title="Musik · Türkei",Kral Pop TV HD
+http://dygvideo.dygdigital.com/live/hls/kralpop
+#EXTINF:-1 tvg-id="Number1TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/number1-tv-tr.png" group-title="Musik · Türkei",Number 1 TV HD
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e17cd6360b_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Number1Turk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/number1-turk-tr.png" group-title="Musik · Türkei",Number 1 Türk HD
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/chunklist.m3u8
+#EXTINF:-1 tvg-id="Number1Damar.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/number1-tv-tr.png" group-title="Musik · Türkei",Number 1 Damar HD
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Number1Ask.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/number1-tv-tr.png" group-title="Musik · Türkei",Number 1 Aşk HD
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Number1Rap.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/number1-tv-tr.png" group-title="Musik · Türkei",Number 1 Rap HD
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist_b400000.m3u8
+#EXTINF:-1 tvg-id="PowerDance.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/power-tv-tr.png" group-title="Musik · Türkei",Power Dance HD
+https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerLove.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/power-tv-tr.png" group-title="Musik · Türkei",Power Love HD
+https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTaptaze.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Musik · Türkei",PowerTürk Taptaze HD
+https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Cine5.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Filme & Serien · Türkei",Cine 5 HD
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Sinema1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Filme & Serien · Türkei",Sinema 1 HD
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BiKanal.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · Türkei",Bi Kanal HD
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+#EXTINF:-1 tvg-id="PersianaTurkiye.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Filme & Serien · Türkei",Persiana Türkiye HD
+https://turkhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TBMMTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-haber-tr.png" group-title="Politik & Nachrichten · Türkei",TBMM TV HD
+https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
+#EXTINF:-1 tvg-id="UlusalKanal.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ulusal-kanal-tr.png" group-title="Nachrichten · Türkei",Ulusal Kanal HD
+https://internettv.guventechnology.com/hls/ulusaltv/index.m3u8
+#EXTINF:-1 tvg-id="AkitTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/akit-tv-tr.png" group-title="Nachrichten · Türkei",Akit TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/akittvhd.m3u8
+#EXTINF:-1 tvg-id="TGRTEU.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tgrt-eu-tr.png" group-title="Diaspora · Europa/TR",TGRT EU HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tgrthd.m3u8
+#EXTINF:-1 tvg-id="KozaTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Adana",Koza TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/kozatvhd.m3u8
+#EXTINF:-1 tvg-id="AgroTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ciftci-tv-tr.png" group-title="Dokumentation & Kultur · Türkei",Agro TV HD
+https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
+#EXTINF:-1 tvg-id="CiftciTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ciftci-tv-tr.png" group-title="Dokumentation & Kultur · Türkei",Çiftçi TV HD
+https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
+#EXTINF:-1 tvg-id="TarimTurkTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ciftci-tv-tr.png" group-title="Dokumentation & Kultur · Türkei",Tarım Türk TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tarimturk.m3u8
+#EXTINF:-1 tvg-id="KoyTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ciftci-tv-tr.png" group-title="Kultur & Regional · Türkei",Köy TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/koytv.m3u8
+#EXTINF:-1 tvg-id="ShowTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/show-tv-tr.png" group-title="Vollprogramm · Türkei",Show Türk HD (1080p Filbox)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/showturkhd.m3u8
+#EXTINF:-1 tvg-id="A2.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/atv-tr.png" group-title="Unterhaltung & Serien · Türkei",A2 TV HD (Filbox)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/a2hd.m3u8
+#EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · Türkei",Haber Global HD (Filbox)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/haberglobalhd.m3u8
+#EXTINF:-1 tvg-id="ETVManisa.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Manisa",ETV Manisa HD
+https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
+#EXTINF:-1 tvg-id="Tivi6.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · Türkei",Tivi 6 HD
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+#EXTINF:-1 tvg-id="Sat7Turk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/sat-7-turk-tr.png" group-title="Kultur · Türkei",Sat 7 Türk HD
+https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
+#EXTINF:-1 tvg-id="FinansTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bloomberg-ht-tr.png" group-title="Wirtschaft · Türkei",Finans Türk TV HD
+https://yayin30.haber100.com/live/finansturk/playlist.m3u8
+#EXTINF:-1 tvg-id="TurkHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · Türkei",TürkHaber TV HD
+https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleNews.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · Türkei",Tele News HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/telenewshd.m3u8
+#EXTINF:-1 tvg-id="SifirTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Antalya",Sıfır TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/sifirtvhd.m3u8
+#EXTINF:-1 tvg-id="Kanal1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · Türkei",Kanal 1 HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/kanal1hd.m3u8
+#EXTINF:-1 tvg-id="Van65TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyar-tv-tr.png" group-title="Regional · Van",Van 65 TV HD
+https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
+#EXTINF:-1 tvg-id="TV41.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Kocaeli",TV 41 HD
+https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8
+#EXTINF:-1 tvg-id="TV264.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Sakarya",TV 264 HD
+https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TV42.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Konya",TV 42 HD
+https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
+#EXTINF:-1 tvg-id="VuslatTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Malatya",Vuslat TV HD
+https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
+#EXTINF:-1 tvg-id="AksuTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Kahramanmaraş",Aksu TV HD
+https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
+#EXTINF:-1 tvg-id="AltasTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Ordu",Altaş TV HD
+https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="ESTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Eskişehir",ES TV HD
+https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
+#EXTINF:-1 tvg-id="TRTEBAIlkokul.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-cocuk-tr.png" group-title="Bildung & Kinder · Türkei",TRT EBA İlkokul HD
+https://tv-e-okul00.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTEBAOrtaokul.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-cocuk-tr.png" group-title="Bildung & Kinder · Türkei",TRT EBA Ortaokul HD
+https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTEBALise.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-haber-tr.png" group-title="Bildung · Türkei",TRT EBA Lise HD
+https://tv-e-okul02.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="KabeTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyanet-tv-tr.png" group-title="Kultur & Religion · Türkei",Kabe TV HD
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/kabetv.m3u8
+#EXTINF:-1 tvg-id="DHACanli.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/cnn-turk-tr.png" group-title="Nachrichten · Türkei",DHA Canlı HD
+https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
+#EXTINF:-1 tvg-id="4UTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · Türkei",4U TV HD
+https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-1-tr.png" group-title="Ulusal & Dizi · Türkei",TRT 1 HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/trt1hd.m3u8
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-d-tr.png" group-title="Ulusal & Dizi · Türkei",Kanal D HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/kanaldhd.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/star-tv-tr.png" group-title="Ulusal & Dizi · Türkei",Star TV HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/startvhd.m3u8
+#EXTINF:-1 tvg-id="TV8.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tv8-tr.png" group-title="Show & Filme · Türkei",TV8 HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tv8hd.m3u8
+#EXTINF:-1 tvg-id="Haberturk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haberturk-tr.png" group-title="Nachrichten · Türkei",Habertürk HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/haberturkhd.m3u8
+#EXTINF:-1 tvg-id="HalkTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/halk-tv-tr.png" group-title="Nachrichten · Türkei",Halk TV HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/halktvhd.m3u8
+#EXTINF:-1 tvg-id="NTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ntv-tr.png" group-title="Nachrichten · Türkei",NTV HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/ntvhd.m3u8
+#EXTINF:-1 tvg-id="Kanal7.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-7-tr.png" group-title="Filme & Dizi · Türkei",Kanal 7 HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/kanal7hd.m3u8
+#EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tgrt-haber-tr.png" group-title="Nachrichten · Türkei",TGRT Haber HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/tgrthaberhd.m3u8
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-haber-tr.png" group-title="Nachrichten · Türkei",TRT Haber HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/trthaberhd.m3u8
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-cocuk-tr.png" group-title="Kinder · Türkei",TRT Çocuk HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/trtcocukhd.m3u8
+#EXTINF:-1 tvg-id="ASpor.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png" group-title="Sport Live · Türkei",A Spor HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/asporhd.m3u8
+#EXTINF:-1 tvg-id="24TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/24-tr.png" group-title="Nachrichten · Türkei",24 TV HD (1080p MNCDN)
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="360TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Ulusal & Filme · Türkei",360 TV HD (1080p MNCDN)
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TV4.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · Türkei",TV4 HD (1080p MNCDN)
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TELE1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tele1-tr.png" group-title="Nachrichten · Türkei",TELE1 HD (1080p Ercdn)
+https://tele1-live.ercdn.net/tele1/tele1.m3u8
+#EXTINF:-1 tvg-id="NOW.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/now-tr.png" group-title="Serien & Dizi · Türkei",NOW Türkiye HD (720p Ercdn)
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+#EXTINF:-1 tvg-id="ATV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/atv-tr.png" group-title="Ulusal & Dizi · Türkei",ATV HD (1080p Ercdn)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:-1 tvg-id="KralPopTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kral-pop-tr.png" group-title="Musik · Türkei",Kral Pop TV HD (DaionCDN)
+https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
+#EXTINF:-1 tvg-id="HTSporTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-spor-tr.png" group-title="Sport Live · Türkei",HTSpor TV HD (Ciner)
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-id="KonyaOlayTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Konya",Konya Olay TV HD
+https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
+#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyanet-tv-tr.png" group-title="Kultur · Türkei",Lalegül TV HD
+https://lbl.netmedya.net/hls/lalegultv.m3u8
+#EXTINF:-1 tvg-id="MaviKaradeniz.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Musik & Regional · Karadeniz",Mavi Karadeniz TV HD
+https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
+#EXTINF:-1 tvg-id="On4TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Kultur & Nachrichten · Türkei",On4 TV HD
+https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PatiTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung & Natur · Türkei",Pati TV HD
+https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
+#EXTINF:-1 tvg-id="SemerkandTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyanet-tv-tr.png" group-title="Kultur · Türkei",Semerkand TV HD
+https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TrabzonTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Regional · Trabzon",Trabzon Büyükşehir TV HD
+https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8
+#EXTINF:-1 tvg-id="UrfaNatikTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/diyar-tv-tr.png" group-title="Regional · Şanlıurfa",Urfa Natik TV HD
+https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
+#EXTINF:-1 tvg-id="ASTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Bursa",AS TV Bursa HD
+https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
+#EXTINF:-1 tvg-id="BirTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · Türkei",Bir TV HD
+https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="LineTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Bursa",Line TV Bursa HD
+https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="MekameleenTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · International",Mekameleen TV TR
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SabanTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Kino & Klassiker · Türkei",Şaban TV
+https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8
+#EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/benguturk-tv-tr.png" group-title="Nachrichten · Türkei",Bengütürk TV HD (Ensonhaber)
+https://tv.ensonhaber.com/benguturk/benguturk.m3u8
+#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/beyaz-tv-tr.png" group-title="Ulusal & Unterhaltung · Türkei",Beyaz TV HD (1080p DaionCDN)
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+#EXTINF:-1 tvg-id="BloombergHT.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bloomberg-ht-tr.png" group-title="Wirtschaft & Nachrichten · Türkei",Bloomberg HT HD (Ciner)
+https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
+#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-belgesel-tr.png" group-title="Doku & Wissen · Türkei",TRT Belgesel HD (Medya TRT)
+https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTArabi.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-haber-tr.png" group-title="Nachrichten · TRT",TRT Arabi HD (Medya TRT)
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="APara.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-haber-tr.png" group-title="Wirtschaft & Nachrichten · Türkei",A Para HD (1080p Ercdn)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
+#EXTINF:-1 tvg-id="DMAX.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Doku & Lifestyle · Türkei",DMAX Türkiye HD (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/star-tv-tr.png" group-title="Diaspora & Dizi · Europa/TR",EuroStar HD (1080p)
+https://parsa-tv.ya267961.workers.dev/Euro-Star
+#EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-d-tr.png" group-title="Serien & Dizi · Türkei",Kanal D Drama HD
+http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+#EXTINF:-1 tvg-id="Number1TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Musik · Türkei",Number 1 TV HD (720p)
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ATVAlanya.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/atv-tr.png" group-title="Regional · Alanya / Antalya",ATV Alanya HD (1080p)
+https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal12.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Türkei",Kanal 12 (720p)
+https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal15.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Burdur",Kanal 15 (720p Burdur)
+https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal26.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Eskişehir",Kanal 26 (720p Eskişehir)
+https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal32.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Isparta",Kanal 32 (720p Isparta)
+https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal58.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Sivas",Kanal 58 (720p Sivas)
+https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
+#EXTINF:-1 tvg-id="KanalFirat.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Elazığ",Kanal Fırat (720p Elazığ)
+https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
+#EXTINF:-1 tvg-id="KanalV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Antalya",Kanal V (720p Antalya)
+https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
+#EXTINF:-1 tvg-id="CayTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Rize / Karadeniz",Çay TV Rize (720p)
+https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="IcelTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Mersin",İçel TV Mersin (1080p)
+https://edge.taksimbilisim.com/iceltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="BRTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Karabük",BRTV Karabük (720p)
+https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
+#EXTINF:-1 tvg-id="DenizPostasiTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Kayseri",Deniz Postası TV Kayseri (720p)
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+#EXTINF:-1 tvg-id="ERTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Malatya",ER TV Malatya (1080p)
+https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
+#EXTINF:-1 tvg-id="FortunaTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Lifestyle · Türkei",Fortuna TV (1080p)
+https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="HunatTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Kayseri",Hunat TV Kayseri (720p)
+https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
+#EXTINF:-1 tvg-id="KayTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Kayseri",Kay TV Kayseri (576p)
+https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
+#EXTINF:-1 tvg-id="KayiTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Vollprogramm · Türkei",Kayı TV (1080p)
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
+#EXTINF:-1 tvg-id="KentTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional & Kultur · Türkei",Kent Türk TV (1080p)
+https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
+#EXTINF:-1 tvg-id="LifeTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · Türkei",Life TV Türkiye (720p)
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
+#EXTINF:-1 tvg-id="MercanTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Adıyaman",Mercan TV Adıyaman (576p)
+https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
+#EXTINF:-1 tvg-id="MojTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · Türkei",Moj TV (1080p)
+https://mojhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MTurkTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Muğla",MTürk TV Muğla (720p)
+https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="OBBTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Ordu",OBB TV Ordu (480p)
+https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
+#EXTINF:-1 tvg-id="OlayTurkTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · Kayseri",Olay Türk TV Kayseri (720p)
+https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
+#EXTINF:-1 tvg-id="SunRTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Mersin",Sun RTV Mersin (720p)
+https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
+#EXTINF:-1 tvg-id="TempoTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Türkei",Tempo TV (720p)
+https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
+#EXTINF:-1 tvg-id="TurkHaberTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · Türkei",TürkHaber TV (1080p)
+https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="TV1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Kayseri",TV 1 Kayseri (720p)
+https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="TV52.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Ordu",TV 52 Ordu (720p)
+https://edge.taksimbilisim.com/tv52/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="TVDen.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Aydın",TV Den Aydın (576p)
+http://canli.tvden.com.tr/hls/live.m3u8
+#EXTINF:-1 tvg-id="TonTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Çanakkale",Ton TV Çanakkale (720p)
+https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
+#EXTINF:-1 tvg-id="ArasTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Erzurum",Aras TV (576p)
+http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="MCTV.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung & Europa · Türkei",MC TV (720p)
+https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live
+#EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-cocuk-tr.png" group-title="Kinder & Animation · Türkei",Cartoon Network Türkiye
+http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-id="BBCFirst.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Serien & Filme · Türkei",BBC First Türkiye (Türkçe)
+http://88.212.7.14/live/bbc_first/index.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-1-tr.png" group-title="Ulusal & Dizi · Türkei",TRT 1 HD (1080p Medya TRT)
+https://tv-trt1.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 tvg-id="AHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-haber-tr.png" group-title="Nachrichten · Türkei",A Haber HD (Filbox Mirror)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/ahaberhd.m3u8
+#EXTINF:-1 tvg-id="ATVAvrupa.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/atv-tr.png" group-title="Diaspora & Dizi · Europa/TR",ATV Avrupa HD (Filbox)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/atvavrupa.m3u8
+#EXTINF:-1 tvg-id="MinikaCocuk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/minika-cocuk-tr.png" group-title="Kinder · Türkei",Minika Çocuk HD (Filbox)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/minikacocuk.m3u8
+#EXTINF:-1 tvg-id="Spacetoon.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/cartoon-network-tr.png" group-title="Kinder & Anime · Türkei",Spacetoon Türkiye HD (Filbox)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/main/filbox/spacetoonhd.m3u8
+#EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-d-tr.png" group-title="Serien & Dizi · Türkei",Kanal D Drama HD (1080p Amagi)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
+#EXTINF:-1 tvg-id="TRTTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-turk-tr.png" group-title="Diaspora & Kultur · Europa/TR",TRT Türk HD (EU Mirror)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="NOW.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/now-tr.png" group-title="Ulusal & Dizi · Türkei",NOW TV HD (Adaptive Ercdn)
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:-1 tvg-id="NOW.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/now-tr.png" group-title="Ulusal & Dizi · Türkei",NOW TV HD (Mirror)
+https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Musik · Türkei",PowerTürk TV HD (PowerApp)
+https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/power-tv-tr.png" group-title="Musik · Türkei",Power TV HD (Artı Dijital)
+https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
+#EXTINF:-1 tvg-id="NaturalTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-belgesel-tr.png" group-title="Doku & Natur · Türkei",Natural / Afroturk TV HD (1080p)
+https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Haber61TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Regional · Trabzon",Haber61 TV HD (Mirror)
+https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal23.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Elazığ",Kanal 23 Elazığ HD (Artı Dijital)
+https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8
+#EXTINF:-1 tvg-id="AzTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Vollprogramm · Türki-Welt / AZ",AzTV HD (Aserbaidschan · Türkisch)
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 tvg-id="AzadTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/atv-tr.png" group-title="Vollprogramm & Dizi · AZ",Azad TV / ATV HD (AZ)
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 tvg-id="ARB24.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · AZ",ARB 24 HD (Nachrichten AZ)
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 tvg-id="BakuTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten & Doku · AZ",Baku TV HD (1080p)
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 tvg-id="SpaceTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung & Filme · AZ",Space TV HD (AZ)
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 tvg-id="KanalS.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · AZ",Kanal S HD (AZ)
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 tvg-id="AyazTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Unterhaltung & Musik · AZ",Ayaz TV HD (1080p)
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 tvg-id="SinemaTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kral-pop-tr.png" group-title="Musik & Kino · TR/AZ",Sinema & Music TV HD (TR/AZ)
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
+#EXTINF:-1 tvg-id="GunAZTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Kultur & Nachrichten · AZ",GunAZ TV HD
+https://tv.gunaz.tv/hls/live.m3u8
+#EXTINF:-1 tvg-id="FTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Lifestyle & Kultur · AZ",FTV HD (AZ)
+https://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 tvg-id="ShirvanTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · TR/AZ",Şirvan TV HD
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="SonUmidTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Kultur & Familie · TR/AZ",Son Ümid TV HD
+https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
+#EXTINF:-1 tvg-id="GRTTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Gaziantep",Gaziantep GRT TV HD
+https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8
+#EXTINF:-1 tvg-id="Time35TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · İzmir",İzmir Time 35 TV HD
+https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RizeTurkTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Rize",Rize Türk TV HD
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="Gurbet24TV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Diaspora · Europa/TR",Gurbet 24 TV HD
+http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8
+#EXTINF:-1 tvg-id="BrukselTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Diaspora · Europa/TR",Brüksel Türk TV HD
+https://live.euromediacenter.com/brukselturk/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Kanal34.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · İstanbul",Kanal 34 HD (İstanbul)
+https://live.euromediacenter.com/kanal34/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Kanal19.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Çorum",Kanal 19 HD (Çorum)
+https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Kanal53.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Rize",Kanal 53 HD (Rize)
+https://kanal53.ozelip.com:3448/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="KanalPlus.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Unterhaltung · Türkei",Kanal Plus Türkiye HD
+https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist.m3u8
+#EXTINF:-1 tvg-id="KozaTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Adana",Koza TV HD (Adana)
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
+#EXTINF:-1 tvg-id="MercanTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Adıyaman",Mercan TV HD (Adıyaman)
+https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/chunks.m3u8
+#EXTINF:-1 tvg-id="ArasTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Regional · Ostanatolien",ARAS TV HD
+https://2.rtmp.org/tv217/yayin.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="THTurkHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haber-global-tr.png" group-title="Nachrichten · Türkei",TH Türk Haber HD
+https://edge2.taksimbilisim.com/turkhaber/bant1/chunks.m3u8
+#EXTINF:-1 tvg-id="TYTTurk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Ulusal & Kultur · Türkei",TYT Türk HD (1080p Ercdn)
+https://tytturk-live.ercdn.net/tytturk/tytturk_1080p.m3u8
+#EXTINF:-1 tvg-id="PowerTurkAkustik.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Musik · Türkei",PowerTürk Akustik HD
+https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkSlow.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Musik · Türkei",PowerTürk Slow HD
+https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTaptaze.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/powerturk-tr.png" group-title="Musik · Türkei",PowerTürk Taptaze HD
+http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NR1FashionOne.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/number1-tv-tr.png" group-title="Lifestyle & Musik · Türkei",NR1 Fashion One HD
+http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Sat7Turk.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/360-tr.png" group-title="Kultur · Türkei",Sat-7 Türk HD
+https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AzStarTV.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/star-tv-tr.png" group-title="Vollprogramm · Türki-Welt / AZ",Az Star TV HD (Azerbaycan)
+http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ANews.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-news-tr.png" group-title="Nachrichten · Türkei",A News HD (1080p Filbox)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+#EXTINF:-1 tvg-id="DasErste.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ard-de.png" group-title="Vollprogramm · Deutschland",Das Erste HD
+https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="ARD-alpha.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ard-alpha-de.png" group-title="Bildung & Doku · Deutschland",ARD-alpha HD
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/wdr-dusseldorf-de.png" group-title="Dritte Programme · Deutschland",WDR Köln HD
+https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ndrhd.png" group-title="Dritte Programme · Deutschland",NDR Niedersachsen HD
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#EXTINF:-1 tvg-id="BRFernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/brhd.png" group-title="Dritte Programme · Deutschland",BR Fernsehen Süd HD
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="HR.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/hr.png" group-title="Dritte Programme · Deutschland",hr-fernsehen HD
+https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
+#EXTINF:-1 tvg-id="SRFernsehen.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sr-fernsehen-de.png" group-title="Dritte Programme · Deutschland",SR Fernsehen HD
+https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+#EXTINF:-1 tvg-id="Kika.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kika-de.png" group-title="Kinder · Deutschland",KiKA HD
+https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
+#EXTINF:-1 tvg-id="WeltderWunder.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/welt-der-wunder-de.png" group-title="Dokumentation · Deutschland",Welt der Wunder TV
+https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
+#EXTINF:-1 tvg-id="Dokusat.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dokusat-de.png" group-title="Dokumentation · Deutschland",Dokusat HD
+https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
+#EXTINF:-1 tvg-id="DeLuxeMusic.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/deluxemusic.png" group-title="Musik · Deutschland",DELUXE MUSIC HD
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-id="DeLuxeMusicDance.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/deluxemusicdance.png" group-title="Musik · Deutschland",DELUXE MUSIC DANCE
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+#EXTINF:-1 tvg-id="DeLuxeMusicRap.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/deluxemusicrap.png" group-title="Musik · Deutschland",DELUXE MUSIC RAP
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+#EXTINF:-1 tvg-id="DeutschesMusikFernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/deutschesmusikfernsehen.png" group-title="Musik · Deutschland",Deutsches Musik Fernsehen
+https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
+#EXTINF:-1 tvg-id="BibelTV.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/bibel-tv-de.png" group-title="Kultur & Familie · Deutschland",Bibel TV HD
+https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="lilo.tv" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/lilotv.png" group-title="Unterhaltung · Deutschland",Lilo.TV HD
+https://lilo.iptv-playoutcenter.de/lilo/lilo-sat1/playlist.m3u8
+#EXTINF:-1 tvg-id="MunchenTV.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/muenchentv.png" group-title="Regional · Bayern",münchen.tv HD
+https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-id="FrankenTV.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/frankenfernsehen.png" group-title="Regional · Bayern",Franken Fernsehen HD
+https://stream03.welocal.stream/stream/fhd-frankenfernsehen_199261/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-spor-yildiz-tr.png" group-title="Sport Live · Türkei",TRT Spor Yıldız HD
+https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
+#EXTINF:-1 tvg-id="TJKTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tjk-tv-tr.png" group-title="Pferdesport · Türkei",TJK TV HD
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 tvg-id="Sport1.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-de.png" group-title="Sport Live · Deutschland",Sport1 Deutschland HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/more-than-sports-tv-de.png" group-title="Sport Live · Deutschland",More Than Sports TV HD
+https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+#EXTINF:-1 tvg-id="ORFSportPlus.at" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/orf-sport-plus-at.png" group-title="Sport Live · Österreich",ORF Sport+ HD
+https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/wedo-sports-de.png" group-title="Fußball · International",FIFA+ Deutsch HD
+https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="FenerbahceTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/fb-tv-tr.png" group-title="Sport Live · Fenerbahçe SK / Türkei",Fenerbahçe TV HD (FB TV)
+http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSports1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png" group-title="Sport Live · Türkei",beIN Sports 1 HD
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png" group-title="Sport Live · Türkei",beIN Sports 2 HD
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-id="beINSports3.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png" group-title="Sport Live · Türkei",beIN Sports 3 HD
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-id="beINSports4.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png" group-title="Sport Live · Türkei",beIN Sports 4 HD
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+#EXTINF:-1 tvg-id="CBCSport.az" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/azerbaijan/cbc-sport-az.png" group-title="Sport Live · Türkei / Region",CBC Sport HD
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-de.png" group-title="Sport Live · International",Bahrain Sports 1 HD
+https://stream.media.gov.bh/live/smil:sports1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BahrainSports2.bh" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-de.png" group-title="Sport Live · International",Bahrain Sports 2 HD
+https://stream.media.gov.bh/live/smil:sports2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN8.us" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-de.png" group-title="Sport Live · ESPN International",ESPN8 The Ocho HD
+https://espn-espnocho-1-us.plex.tv/hls/main/live.m3u8
+#EXTINF:-1 tvg-id="WorldofFreesports.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/red-bull-tv-de.png" group-title="Freesports · Deutschland",World of Freesports HD
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RealMadridTV.es" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-de.png" group-title="Fußball · International",Real Madrid TV HD
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1 tvg-id="AlIraqiaSports.iq" tvg-logo="https://redin14.github.io/kurdish-tv-playlist/logos/nrt-tv.png" group-title="Sport Live · Region",Al Iraqia Sport HD
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1 tvg-id="TV85.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tv8-5-tr.png" group-title="Sport Live · Türkei",TV8.5 HD
+https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8?app=tv8bucuk_web&ce=3
+#EXTINF:-1 tvg-id="EkolSports.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png" group-title="Sport Live · Türkei",Ekol Sports HD
+https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
+#EXTINF:-1 tvg-id="TAYTV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tjk-tv-tr.png" group-title="Pferdesport · Türkei",TAY TV HD
+https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8
